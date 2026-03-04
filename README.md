@@ -4,6 +4,8 @@
 
 Weather Insights ETL is an automated pipeline that fetches real-time weather data from the OpenWeatherMap API, transforms the data, and stores it in AWS S3 using Apache Airflow. This project demonstrates scalable data engineering practices for building robust ETL workflows in the cloud.
 
+<img width="1771" height="599" alt="project_digram" src="https://github.com/user-attachments/assets/585ebd76-6c8a-48bb-a079-1a30032c5d7c" />
+
 ###  Features
 
 - Fetches live weather data from the OpenWeatherMap API.
